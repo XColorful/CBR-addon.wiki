@@ -68,6 +68,7 @@ _实体生成器配置_
 }
 ```
 _区域功能词条_
+> 1.21.6Motion（int列表）需要写成 _[I;0,-1,0]_
 ```json
 {
 	"zoneFuncType": "entity",
@@ -162,6 +163,7 @@ _entity spawner config_
 }
 ```
 _zone function entry_
+> 1.21.6Motion (int list) needs to be written as _[I;0,-1,0]_
 ```json
 {
 	"zoneFuncType": "entity",
