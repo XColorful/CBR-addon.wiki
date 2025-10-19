@@ -68,7 +68,7 @@ _实体生成器配置_
 }
 ```
 _区域功能词条_
-> 1.21.6Motion（int列表）需要写成 _[I;0,-1,0]_
+> 自1.21.6起格式不断变化且功能受限，如int列表需要写成 _[I;0,-1,0]_ 并且模组作者目前已知不支持部分类型数据写入，因此不保证成功写入实体NBT
 ```json
 {
 	"zoneFuncType": "entity",
@@ -163,7 +163,7 @@ _entity spawner config_
 }
 ```
 _zone function entry_
-> 1.21.6Motion (int list) needs to be written as _[I;0,-1,0]_
+> Since 1.21.6, the format has been changing and the functions are limited. For example, the int list needs to be written as _[I;0,-1,0]_. And the mod author currently knows that some types of data are not supported. Therefore, the successful writing of entity NBT is not guaranteed.
 ```json
 {
 	"zoneFuncType": "entity",
