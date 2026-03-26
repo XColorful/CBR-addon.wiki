@@ -1,4 +1,6 @@
-# 区域配置扩展
+[English](#English)
+
+## 区域配置扩展
 
 扩展自[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
 
@@ -94,6 +96,8 @@ _区域功能词条_
 ```
 
 # English
+
+## Zone config addon
 
 Extended from [Zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
 
